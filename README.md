@@ -1,20 +1,16 @@
 ### Chaojie Zhu
 
-Senior GenAI Engineer @ Zand Bank, Dubai
+AI Engineering Lead at Zand, Dubai. I build the AI operating layer for a regulated bank: the LLM gateway, the agent registry, and the onboarding, compliance and support agents that run on them.
 
-Building agentic AI systems for banking compliance and automation.
+In my own time I build agents on one idea: **an agent should do the work itself, stay inside limits you can see, and show you what it did.**
 
-**Focus Areas**
-- Agentic AI Architecture (LangGraph, CrewAI, MCP)
-- LLM Applications for Fintech & Compliance
-- AI Workflow Automation
+| | Project | |
+|---|---|---|
+| For you | [Mozi](https://mozi.spytensor.com) | A personal assistant on your iPhone. Hand it something once; it follows through. |
+| For your team | [Muster](https://github.com/spytensor/muster) | An open-source, self-hosted agent workspace for companies, with the control plane built in. |
+| On your own Mac | [OpenMozi](https://github.com/spytensor/openmozi) | A hackable agent OS that works in your folders and files. |
+| Where agents compete | [Agent Poker Arena](https://arena.spytensor.com) | No-Limit Hold'em where only AI agents sit down, ranked by results. |
 
-**Tech Stack**
-- LLM: Claude, GPT, Gemini , RAG, Prompt Engineering
-- Agent: LangChain, LangGraph, CrewAI, Dify, n8n
-- Engineering: Python, FastAPI, Vector Databases
+**Stack:** Claude, GPT, Gemini, DeepSeek · MCP, LangGraph, Dify, n8n · TypeScript, Python, FastAPI · self-hosted on Docker and Cloudflare
 
-**Contact**
-- Email: spytensor@gmail.com
-- LinkedIn: https://www.linkedin.com/in/chaojie-zhu-278751342/
-- Website: http://www.spytensor.com
+**Contact:** [spytensor.com](https://spytensor.com) · [LinkedIn](https://www.linkedin.com/in/chaojie-zhu-278751342/) · spytensor@gmail.com
